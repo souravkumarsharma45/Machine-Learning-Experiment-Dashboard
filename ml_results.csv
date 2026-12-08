@@ -1,0 +1,7 @@
+Dataset,Algorithm,Accuracy,Precision,Recall,F1 Score
+Iris,Random Forest,90.0,90.24,90.0,89.97
+Iris,Decision Tree,93.33,93.33,93.33,93.33
+Iris,K-Nearest Neighbors,93.33,94.44,93.33,93.27
+Iris,Support Vector Machine,96.67,96.97,96.67,96.66
+Iris,Logistic Regression,93.33,93.33,93.33,93.33
+Iris,Naive Bayes,96.67,96.97,96.67,96.66

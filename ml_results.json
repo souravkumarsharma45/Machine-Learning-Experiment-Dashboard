@@ -1,0 +1,50 @@
+[
+    {
+        "Dataset": "Iris",
+        "Algorithm": "Random Forest",
+        "Accuracy": 90.0,
+        "Precision": 90.24,
+        "Recall": 90.0,
+        "F1 Score": 89.97
+    },
+    {
+        "Dataset": "Iris",
+        "Algorithm": "Decision Tree",
+        "Accuracy": 93.33,
+        "Precision": 93.33,
+        "Recall": 93.33,
+        "F1 Score": 93.33
+    },
+    {
+        "Dataset": "Iris",
+        "Algorithm": "K-Nearest Neighbors",
+        "Accuracy": 93.33,
+        "Precision": 94.44,
+        "Recall": 93.33,
+        "F1 Score": 93.27
+    },
+    {
+        "Dataset": "Iris",
+        "Algorithm": "Support Vector Machine",
+        "Accuracy": 96.67,
+        "Precision": 96.97,
+        "Recall": 96.67,
+        "F1 Score": 96.66
+    },
+    {
+        "Dataset": "Iris",
+        "Algorithm": "Logistic Regression",
+        "Accuracy": 93.33,
+        "Precision": 93.33,
+        "Recall": 93.33,
+        "F1 Score": 93.33
+    },
+    {
+        "Dataset": "Iris",
+        "Algorithm": "Naive Bayes",
+        "Accuracy": 96.67,
+        "Precision": 96.97,
+        "Recall": 96.67,
+        "F1 Score": 96.66
+    }
+]
